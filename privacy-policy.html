@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Open Clipboard URLs</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --line: #d8dee8;
+      --accent: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(37, 99, 235, 0.08);
+    }
+
+    h1, h2 {
+      line-height: 1.3;
+      margin: 0 0 14px;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 28px;
+    }
+
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .notice {
+      border-left: 4px solid var(--accent);
+      background: #eff6ff;
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0 24px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0;
+    }
+
+    .lang-block {
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Open Clipboard URLs</div>
+      <div class="meta">Last updated: 2026-03-20</div>
+
+      <div class="notice">
+        Open Clipboard URLs reads clipboard text locally in the extension popup to detect URLs selected by the user and open them in browser tabs.
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>
+        Open Clipboard URLs is a Chrome extension that helps users open one or more copied URLs in separate browser tabs.
+        The extension processes clipboard text locally in the browser to detect URLs and does not provide online services,
+        user accounts, or cloud storage.
+      </p>
+
+      <h2>2. Information the Extension Accesses</h2>
+      <p>The extension may access the following information only when the user opens the popup and uses the extension:</p>
+      <ul>
+        <li>Clipboard text, for the purpose of detecting HTTP and HTTPS URLs</li>
+        <li>Browser tab creation, for the purpose of opening detected URLs in new tabs</li>
+      </ul>
+
+      <h2>3. How Information Is Used</h2>
+      <p>The extension uses clipboard text only to:</p>
+      <ul>
+        <li>Detect URLs copied by the user</li>
+        <li>Remove duplicate URLs before opening tabs</li>
+        <li>Show the number of detected URLs and a warning for large batches</li>
+        <li>Open the detected URLs in separate browser tabs after user action</li>
+      </ul>
+
+      <h2>4. Data Sharing and Transmission</h2>
+      <p>
+        The extension does not send clipboard contents to external servers.
+        The extension does not sell, transfer, or share clipboard data with third parties.
+        The extension does not use analytics, advertising SDKs, or remote logging.
+      </p>
+
+      <h2>5. Data Storage</h2>
+      <p>
+        Open Clipboard URLs does not store clipboard contents on external servers.
+        The current version of the extension does not maintain user accounts or cloud-based data storage.
+      </p>
+
+      <h2>6. Remote Code</h2>
+      <p>
+        The extension does not use remote code. All executable code required for the extension is packaged with the extension itself.
+      </p>
+
+      <h2>7. User Control</h2>
+      <p>
+        The extension runs only when the user opens the extension popup and interacts with it.
+        Users can stop using the extension at any time by closing the popup or uninstalling the extension.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, please contact the publisher through the contact method provided on the extension listing page.
+      </p>
+
+      <div class="lang-block">
+        <h2>日本語参考</h2>
+        <p>
+          Open Clipboard URLs は、ユーザーがクリップボードにコピーした URL を検出し、別タブで開くための Chrome 拡張機能です。
+          クリップボードの内容は拡張機能のポップアップ内でローカルに処理され、外部サーバーへ送信されません。
+        </p>
+        <ul>
+          <li>HTTP / HTTPS の URL を検出するために、クリップボード内のテキストを読み取ります</li>
+          <li>検出した URL を新しいブラウザタブで開くために、タブ作成機能を使用します</li>
+          <li>重複 URL の統合や件数表示のために、クリップボード内容を一時的に処理します</li>
+          <li>クリップボードの内容を外部送信、販売、第三者提供することはありません</li>
+          <li>分析ツール、広告 SDK、リモートログ送信は使用していません</li>
+          <li>リモートコードは使用していません</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
